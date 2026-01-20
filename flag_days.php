@@ -39,7 +39,7 @@ $dayFns = [
       /*
        * January 20th of every 4th year, unless that's sunday... then 21st
        */
-      if ($year % 4 != 2) {
+      if ($year % 4 != 1) {
          // Not inauguration year
          return;
       }
